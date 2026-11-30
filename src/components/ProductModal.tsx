@@ -141,7 +141,7 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
                   {product.pricePublic !== undefined && product.pricePublic > 0 && (
                     <div>
                       <div className="text-[10px] text-slate-400 uppercase tracking-wider font-bold mb-0.5">
-                        PRECIO PÚBLICO ANTERIOR
+                        PRECIO Precio ANTERIOR
                       </div>
                       <div className="text-lg sm:text-xl font-bold text-slate-400 line-through">
                         ${formatPublicPrice(product.pricePublic)}
@@ -153,7 +153,7 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
                   <div>
                     <div className="flex items-center gap-1.5 mb-0.5">
                       <span className="text-[10px] text-[#e21836] uppercase tracking-wider font-bold">
-                        PRECIO PÚBLICO OFF
+                        PRECIO Precio OFF
                       </span>
                       {product.discount && product.discount !== '0' && product.discount !== '0%' && (
                         <span className="bg-[#e21836] text-white text-[10px] font-black px-1.5 py-0.5 rounded leading-none">
@@ -170,7 +170,7 @@ export function ProductModal({ product, onClose }: ProductModalProps) {
                 /* Regular / Line public price */
                 <div>
                   <div className="text-[10px] text-slate-400 uppercase tracking-wider font-bold mb-0.5">
-                    PRECIO PÚBLICO
+                    PRECIO Precio
                   </div>
                   <div className="text-2xl sm:text-3xl font-black text-[#00205b]">
                     ${product.pricePublic !== undefined && product.pricePublic > 0 ? formatPublicPrice(product.pricePublic) : formatPrice(product.price)}
