@@ -274,27 +274,27 @@ export function ProductCard({ product: initialProduct, variants, isMobileView = 
                 {/* OFF Public Price */}
                 {product.pricePublicDiscounted !== undefined && product.pricePublicDiscounted > 0 ? (
                   <div className="text-sm sm:text-base font-black text-[#e21836] leading-tight">
-                    <span className="text-[9px] text-[#e21836] font-bold uppercase mr-1">Público:</span>
+                    <span className="text-[9px] text-[#e21836] font-bold uppercase mr-1">Precio:</span>
                     <span>${formatPublicPrice(product.pricePublicDiscounted)}</span>
                   </div>
                 ) : (product.pricePublic !== undefined && product.pricePublic > 0) ? (
                   <div className="text-sm sm:text-base font-black text-slate-900 leading-tight">
-                    <span className="text-[9px] text-slate-400 font-bold uppercase mr-1">Público:</span>
+                    <span className="text-[9px] text-slate-400 font-bold uppercase mr-1">Precio:</span>
                     <span>${formatPublicPrice(product.pricePublic)}</span>
                   </div>
                 ) : null}
               </div>
             ) : (
-              /* LINEA / Regular Prices - SOLO PRECIO PÚBLICO */
+              /* LINEA / Regular Prices - SOLO PRECIO Precio */
               <div className="flex flex-col">
                 {(product.pricePublic !== undefined && product.pricePublic > 0) ? (
                   <div className="text-sm sm:text-base leading-tight flex items-baseline justify-between">
-                    <span className="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">Público:</span>
+                    <span className="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">Precio:</span>
                     <span className="font-black text-[#00205b]">${formatPublicPrice(product.pricePublic)}</span>
                   </div>
                 ) : (product.price !== undefined && product.price > 0) ? (
                   <div className="text-sm sm:text-base leading-tight flex items-baseline justify-between">
-                    <span className="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">Público:</span>
+                    <span className="text-[9px] sm:text-[10px] text-slate-400 font-bold uppercase tracking-wider">Precio:</span>
                     <span className="font-black text-[#00205b]">${formatPrice(product.price)}</span>
                   </div>
                 ) : null}
